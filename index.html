@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>XM Game</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <h1>XM OSU</h1>
+
+    <form class="form">
+        <input type="number" class="time-input" placeholder="Время (сек)">
+        <button type="submit">Старт</button>
+    </form>
+
+    <div class="difficulty">
+        <button data-level="easy">Лёгкий</button>
+        <button data-level="medium">Средний</button>
+        <button data-level="hard">Сложный</button>
+    </div>
+
+    <div class="info">
+        <span>Время: <span class="timer">0</span></span>
+        <span>Очки: <span class="score">0</span></span>
+        <span>Рекорд: <span class="record">0</span></span>
+    </div>
+
+    <div class="game-area"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
